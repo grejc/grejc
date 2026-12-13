@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&family=Roboto+Serif:opsz,wght@8..144,400;8..144,500&display=swap');
+
+:root {
+  font-family: 'Roboto Serif', Georgia, serif;
+  color: #e9e3ef;
+  background: #08070d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --font-display: 'Quattrocento', Georgia, serif;
+  --font-body: 'Roboto Serif', Georgia, serif;
+  font-weight: 400;
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: #08070d; scroll-behavior: smooth; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: #08070d; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible { outline: 2px solid #c5a5ff; outline-offset: 4px; }
+::selection { color: #fff; background: #66468d; }
