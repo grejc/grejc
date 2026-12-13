@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecionando...</title>
+    <script>
+      (function () {
+        var path = window.location.pathname + window.location.search + window.location.hash;
+        if (path && path !== '/') {
+          try {
+            window.sessionStorage.setItem('spa_redirect', path);
+          } catch (e) {
+            // Ignore storage access errors in restricted environments.
+          }
+        }
+        window.location.replace('/');
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
