@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&family=Roboto+Serif:opsz,wght@8..144,400;8..144,500&display=swap');
+
+:root {
+  --font-display: 'Quattrocento', Georgia, serif;
+  --font-body: 'Roboto Serif', Georgia, serif;
+
+  --bg-obsidian: #08070d;
+  --bg-deep-violet: #100d18;
+  --bg-surface: rgba(16, 12, 24, 0.76);
+  --bg-surface-solid: #110d19;
+
+  --text-primary: #f2edf8;
+  --text-secondary: #c2bad0;
+  --text-muted: #9e96ad;
+
+  --accent-violet: #b69be9;
+  --accent-violet-strong: #c9b2f5;
+  --accent-cyan: #78c7e3;
+  --accent-mint: #82d4c2;
+
+  --border-subtle: rgba(190, 164, 235, 0.14);
+  --border-medium: rgba(190, 164, 235, 0.28);
+  --border-strong: rgba(202, 176, 248, 0.52);
+
+  --container-width: 1160px;
+}
