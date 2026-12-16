@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "login": "grejc",
+  "seed": "#9D74E8",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "name": "José Gregório",
+    "subtitle": "Explorando a interseção entre inteligência, tecnologia e segurança.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "school",
+        "label": "Bacharel CC · UEMS"
+      },
+      {
+        "icon": "location_on",
+        "label": "MS, Brasil"
+      },
+      {
+        "icon": "security",
+        "label": "AI & Security"
+      }
+    ]
+  },
+  "about": {
+    "title": "Universo do Conhecimento",
+    "items": [
+      {
+        "icon": "school",
+        "label": "Bacharel em Ciência da Computação pela UEMS (MS, Brasil)"
+      },
+      {
+        "icon": "security",
+        "label": "Cibersegurança & ML · Detecção de intrusões (ALF-MoE) e code review seguro"
+      },
+      {
+        "icon": "bar_chart",
+        "label": "Ciência de Dados · Auditoria EDA em 16,23M fluxos e modelagem estatística"
+      },
+      {
+        "icon": "hub",
+        "label": "Sistemas Distribuídos & HPC · Borůvka MPI (800M arestas) e P2P DHT-Chord"
+      },
+      {
+        "icon": "groups",
+        "label": "Engenharia de Software · Gestão (~20 devs no AcadEvent) e Compiladores"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tecnologias e Ferramentas",
+    "groups": [
+      {
+        "title": "Linguagens e Web",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:c",
+            "label": "C"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nestjs",
+            "label": "NestJS"
+          }
+        ]
+      },
+      {
+        "title": "Inteligência e Dados",
+        "items": [
+          {
+            "icon": "psychology",
+            "label": "Machine Learning"
+          },
+          {
+            "icon": "neurology",
+            "label": "Redes Neurais"
+          },
+          {
+            "icon": "brand:tensorflow",
+            "label": "TensorFlow"
+          },
+          {
+            "icon": "brand:dask",
+            "label": "Dask"
+          },
+          {
+            "icon": "lan",
+            "label": "NFStream"
+          }
+        ]
+      },
+      {
+        "title": "Sistemas, HPC e Escrita",
+        "items": [
+          {
+            "icon": "memory",
+            "label": "MPI (OpenMPI)"
+          },
+          {
+            "icon": "terminal",
+            "label": "POSIX / LZ4"
+          },
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:latex",
+            "label": "LaTeX"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "A.L.E.P.H.",
+      "MinimumSpanningTree",
+      "digitalbarber",
+      "Rosy"
+    ],
+    "overrides": {
+      "A.L.E.P.H.": {
+        "icon": "security",
+        "shape": "cookie",
+        "text": "ALF-MoE (TCC UEMS): 5 especialistas neurais e Gating atencional p/ NIDS (99,87% acc)."
+      },
+      "MinimumSpanningTree": {
+        "icon": "hub",
+        "shape": "clover",
+        "text": "Borůvka Híbrido em C + OpenMPI para grafos de 800M arestas (12,8 GB) · 3,89× speedup."
+      },
+      "digitalbarber": {
+        "icon": "brand:react",
+        "shape": "sunny",
+        "text": "Plataforma em desenvolvimento p/ gestão de barbearias, agendamentos e reservas online."
+      },
+      "Rosy": {
+        "icon": "memory",
+        "shape": "flower",
+        "text": "Automação modular de jardim inteligente com sensores sem fio e módulos solares."
+      }
+    },
+    "empty": "Sem descrição no momento.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Atividade no GitHub",
+    "stars": "Estrelas recebidas",
+    "contributions": "Contribuições no ano",
+    "repos": "Repositórios públicos",
+    "followers": "Seguidores",
+    "calendar": "Últimos 21 dias",
+    "weekdays": "DSTQQSS",
+    "languages": "Linguagens nos meus repositórios",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Sequência de contribuições",
+    "current": "Sequência atual",
+    "longest": "Maior sequência no ano",
+    "days": "dias"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/gregoriojosec"
+      },
+      {
+        "icon": "brand:email",
+        "url": "mailto:me@gregorios.dev"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/grejc"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "groups",
+        "label": "Organização AcadEvent",
+        "url": "https://github.com/AcadEvent",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "Todos os repositórios",
+        "url": "https://github.com/grejc?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}

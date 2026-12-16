@@ -1,0 +1,853 @@
+{
+ "key": "b3c69297",
+ "stars": 4,
+ "contributions": 10,
+ "repos": 74,
+ "followers": 45,
+ "languages": [
+  [
+   "Python",
+   851652608
+  ],
+  [
+   "TypeScript",
+   48833536
+  ],
+  [
+   "JavaScript",
+   8631296
+  ],
+  [
+   "C",
+   2522112
+  ],
+  [
+   "HTML",
+   1059840
+  ],
+  [
+   "Java",
+   631808
+  ],
+  [
+   "C++",
+   388096
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 6,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 16,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 1
+ },
+ "pins": [
+  {
+   "name": "grejc",
+   "url": "https://github.com/grejc/grejc",
+   "text": "Welcome to my portfolio page; here you can explore my skills in an interactive way.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "A.L.E.P.H.",
+   "url": "https://github.com/grejc/A.L.E.P.H.",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "grejc.github.io",
+   "url": "https://github.com/grejc/grejc.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "mpidocs",
+   "url": "https://github.com/grejc/mpidocs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "grejc",
+   "url": "https://github.com/grejc/grejc",
+   "text": "Welcome to my portfolio page; here you can explore my skills in an interactive way.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Rosy",
+   "url": "https://github.com/grejc/Rosy",
+   "text": "A solar-powered board for monitoring garden soil moisture levels.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "A.L.E.P.H.",
+   "url": "https://github.com/grejc/A.L.E.P.H.",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "grejc.github.io",
+   "url": "https://github.com/grejc/grejc.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "photocraft",
+   "url": "https://github.com/grejc/photocraft",
+   "text": "PhotoCraft: An open-source, photo editor written by scratch in pure Rust",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "kimi-k3-in-c",
+   "url": "https://github.com/grejc/kimi-k3-in-c",
+   "text": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "cal.diy",
+   "url": "https://github.com/grejc/cal.diy",
+   "text": "Scheduling infrastructure for absolutely everyone.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "caracal",
+   "url": "https://github.com/grejc/caracal",
+   "text": "Multi-agent offensive-security framework on opencode, in a hardened Docker sandbox with human-in-the-loop control.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "mpidocs",
+   "url": "https://github.com/grejc/mpidocs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "MinimumSpanningTree",
+   "url": "https://github.com/grejc/MinimumSpanningTree",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "multiagent",
+   "url": "https://github.com/grejc/multiagent",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "vehicle",
+   "url": "https://github.com/grejc/vehicle",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "pocs",
+   "url": "https://github.com/grejc/pocs",
+   "text": "poc it like it's hot",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "skills-hwai",
+   "url": "https://github.com/grejc/skills-hwai",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "artificial-intelligence-algorithms",
+   "url": "https://github.com/grejc/artificial-intelligence-algorithms",
+   "text": "Algoritmos de Inteligência Artificial implementados em Python - 4º ano - Ciência da Computação.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Fooocus",
+   "url": "https://github.com/grejc/Fooocus",
+   "text": "Focus on prompting and generating",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "git",
+   "url": "https://github.com/grejc/git",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "TrafficMoE_main",
+   "url": "https://github.com/grejc/TrafficMoE_main",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "small-tools-for-hunters",
+   "url": "https://github.com/grejc/small-tools-for-hunters",
+   "text": "I will share my public tools here and strive to keep them updated in the future. Don't forget to give them a star! Your support is appreciated",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "portfolio",
+   "url": "https://github.com/grejc/portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "template-electron-vite-react",
+   "url": "https://github.com/grejc/template-electron-vite-react",
+   "text": "A template project structure for using vite with electron + react",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "skinworth",
+   "url": "https://github.com/grejc/skinworth",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "URI-2669",
+   "url": "https://github.com/grejc/URI-2669",
+   "text": "Trying to solve the problem 2669 from Uri Online Judge",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "c",
+    "math",
+    "uri-online-judge",
+    "urionlinejudge"
+   ]
+  },
+  {
+   "name": "digitalbarber",
+   "url": "https://github.com/grejc/digitalbarber",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "passman",
+   "url": "https://github.com/grejc/passman",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "filter-primes",
+   "url": "https://github.com/grejc/filter-primes",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Beecrowd-2669",
+   "url": "https://github.com/grejc/Beecrowd-2669",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "c-shell",
+   "url": "https://github.com/grejc/c-shell",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "CFN_API",
+   "url": "https://github.com/grejc/CFN_API",
+   "text": "Projetada com Puppeteer essa aplicação pega os dados de um nutricionista no CFN (Conselho Federal de Nutrição) e retorna eles como JSON.",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "sorting_algorithms",
+   "url": "https://github.com/grejc/sorting_algorithms",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Semana-Omnistack-8",
+   "url": "https://github.com/grejc/Semana-Omnistack-8",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "readme-creator",
+   "url": "https://github.com/grejc/readme-creator",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "dtmoney",
+   "url": "https://github.com/grejc/dtmoney",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ProxyCache",
+   "url": "https://github.com/grejc/ProxyCache",
+   "text": "Um servidor proxy cache feito em C++ para linux/windows",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "DesafioConceitosReactNative",
+   "url": "https://github.com/grejc/DesafioConceitosReactNative",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Desafio-6-Bootcamp-RocketSeat",
+   "url": "https://github.com/grejc/Desafio-6-Bootcamp-RocketSeat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Desafio-5-Bootcamp-RocketSeat",
+   "url": "https://github.com/grejc/Desafio-5-Bootcamp-RocketSeat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "newdoc",
+   "url": "https://github.com/grejc/newdoc",
+   "text": "Uma criadora de readme automática",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "TechCar",
+   "url": "https://github.com/grejc/TechCar",
+   "text": "Tech Car é um projeto de revendedora de carros para a matéria de Paradigmas de programação.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "josefilho",
+   "url": "https://github.com/grejc/josefilho",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "SearchBinaryTree",
+   "url": "https://github.com/grejc/SearchBinaryTree",
+   "text": "Códigos de árvore binárias de busca implementados em C com base nos livros Algoritmos - Teoria e Prática (Cormen); Estruturas de Dados e Seus Algoritmos (Szwarcfiter); utilizando visualização com a biblioteca SDL.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "DataStructure",
+   "url": "https://github.com/grejc/DataStructure",
+   "text": "College project of Algorithms and Data Structures II - Chained Allocation",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "tampermonkeyscripts",
+   "url": "https://github.com/grejc/tampermonkeyscripts",
+   "text": "A repo to save my tampermonkey scripts #javascript #javascriptvanilla",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "portfolio-v1",
+   "url": "https://github.com/grejc/portfolio-v1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Desafio-2-Ignite-ReactJS",
+   "url": "https://github.com/grejc/Desafio-2-Ignite-ReactJS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Desafio-1-Ignite-ReactJS",
+   "url": "https://github.com/grejc/Desafio-1-Ignite-ReactJS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "github-explorer-ignite",
+   "url": "https://github.com/grejc/github-explorer-ignite",
+   "text": "Projeto criado para o primeiro módulo do ignite de ReactJS",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "CPP",
+   "url": "https://github.com/grejc/CPP",
+   "text": "Guardar algoritmos e aulas do curso de C++ Intermediário",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "cpu-6502",
+   "url": "https://github.com/grejc/cpu-6502",
+   "text": "Emulating a CPU in C++ (6502)",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "chained-allocation",
+   "url": "https://github.com/grejc/chained-allocation",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "detrminantGauss",
+   "url": "https://github.com/grejc/detrminantGauss",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "recursive-algorithms",
+   "url": "https://github.com/grejc/recursive-algorithms",
+   "text": "Sierpinski triangles and overlapping squares recursive algorithm",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "GoBarber-Mobile",
+   "url": "https://github.com/grejc/GoBarber-Mobile",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Typescript-NodeJS",
+   "url": "https://github.com/grejc/Typescript-NodeJS",
+   "text": "Template typescript nodejs",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "WiserTest",
+   "url": "https://github.com/grejc/WiserTest",
+   "text": "Challenge Login Wiser Test",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "redux-study",
+   "url": "https://github.com/grejc/redux-study",
+   "text": "Repositório para armazenar os estudos de Redux & Redux Saga",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "hyper",
+   "url": "https://github.com/grejc/hyper",
+   "text": "🎨  Omni for Hyper",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Typescript-ReactNative",
+   "url": "https://github.com/grejc/Typescript-ReactNative",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "fibonacci-mips",
+   "url": "https://github.com/grejc/fibonacci-mips",
+   "text": "Calculating of 12 first numbers of fibonacci sequence",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "GoBarber-Backend",
+   "url": "https://github.com/grejc/GoBarber-Backend",
+   "text": "Nivel 02 das aulas do GoStack da Rocketseat",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "GoBarber-Web",
+   "url": "https://github.com/grejc/GoBarber-Web",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Github-Explorer",
+   "url": "https://github.com/grejc/Github-Explorer",
+   "text": "Application to list repositories from Github and other essentials information",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Typescript-ReactJS",
+   "url": "https://github.com/grejc/Typescript-ReactJS",
+   "text": "A template to futures applications with ReactJS configured to use with Typescript. ESLint and Prettier are configured too.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "GoRestaurant-Mobile",
+   "url": "https://github.com/grejc/GoRestaurant-Mobile",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "goRestaurantWeb",
+   "url": "https://github.com/grejc/goRestaurantWeb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "database-relations",
+   "url": "https://github.com/grejc/database-relations",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "fundamentos-react-native",
+   "url": "https://github.com/grejc/fundamentos-react-native",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "fundamentos-reactjs",
+   "url": "https://github.com/grejc/fundamentos-reactjs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "database_upload",
+   "url": "https://github.com/grejc/database_upload",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "DesafioConceitosReacJS",
+   "url": "https://github.com/grejc/DesafioConceitosReacJS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "GoStack_BackEnd",
+   "url": "https://github.com/grejc/GoStack_BackEnd",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Enforcados",
+   "url": "https://github.com/grejc/Enforcados",
+   "text": "Jogo da forca para trabalho de Paradigmas de Programação",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Backend-s",
+   "url": "https://github.com/grejc/Backend-s",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "URI-Online-Judge",
+   "url": "https://github.com/grejc/URI-Online-Judge",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  }
+ ]
+}
